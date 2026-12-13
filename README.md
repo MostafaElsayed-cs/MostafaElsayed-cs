@@ -52,8 +52,6 @@ Turning data, models, and ideas into smart, real-world solutions.
 ---
 
 ### 🤝 Connect With Me
-- 💼 **LinkedIn:www.linkedin.com/in/
-mostafa-elsayed-machinlearning
-
+- 💼 **LinkedIn: https//www.linkedin.com/in/mostafa-elsayed-machinlearning
 - 📧 **Email:mostafa.elsayed.cs@gmail.com
--
+- 💬 **WhatsApp:** [Chat on WhatsApp](https://wa.me/201559493259)
